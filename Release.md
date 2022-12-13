@@ -3,13 +3,16 @@
     ```
     $ python3 describer/describer.py <new_tag_name> --from-tag=<latest-existing-tag>
     ```
-    Raise PR and merge to master
-
-2. Create locally annotated tag
+2. Bump version in `pyproject.toml`:
+    ```
+    $ poetry version A.B.C
+    ```
+3. Raise PR and merge to master
+4. Create locally annotated tag
     ```
     $ git tag -a vA.B.C
     ```
-3. Push tag to the repo
+5. Push tag to the repo
     ```
     $ git push origin vA.B.C
     ```
